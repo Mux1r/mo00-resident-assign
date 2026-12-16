@@ -1,0 +1,12 @@
+{
+  "appVersion": "1.2.0",
+  "rosterVersion": "2026.12",
+  "files": [
+    "web/index.html",
+    "Mo00WebServer.ps1",
+    "Mo00ResidentCore.cs",
+    "GlyphMatcher.cs",
+    "roster.json",
+    "version.json"
+  ]
+}
